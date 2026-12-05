@@ -3,3 +3,6 @@ dist
 dist-ssr
 *.local
 .env
+__pycache__/
+*.py[cod]
+.venv/
